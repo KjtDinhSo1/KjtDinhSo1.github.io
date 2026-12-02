@@ -96,6 +96,7 @@ git commit -m "Cập nhật nội dung"
 git push
 ```
 Khoảng 1 phút sau link sẽ hiện bản mới (nhấn Ctrl+F5 nếu vẫn thấy bản cũ).
+Nếu bạn sửa `style.css`, `main.js` hoặc `data.js`, đổi luôn số `?v=...` ở cuối 3 đường dẫn đó trong `index.html` (ví dụ thành ngày hôm nay). Nhờ vậy trình duyệt của khách tải đúng bản mới, không bị lẫn bản cũ.
 File trong `.gitignore` (mật khẩu `.env`, CSDL trên máy, thư viện `node_modules`) sẽ không bị đưa lên mạng.
 
 ## 11. Lỗi thường gặp
