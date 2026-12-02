@@ -143,7 +143,7 @@ const introDone = new Promise(done => {
   let seen = false; try { seen = sessionStorage.getItem("intro") === "1"; sessionStorage.setItem("intro", "1"); } catch {}
   // chỉ chạy lần đầu vào trang trong mỗi phiên
   if (!loader || seen || matchMedia("(prefers-reduced-motion: reduce)").matches) { if (loader) loader.remove(); return finish(); }
-  const msg = `Xin chào, mình là ${S.name.split(" ").pop()} ♡`, txt = $("#ld-text"), fill = $("#ld-fill"), pct = $("#ld-pct");
+  const msg = `Xin chào, mình là ${S.name.split(" ").pop()} ♡`, txt = $("#ld-text"), fill = $("#ld-fill");
   const D = 1200, t0 = performance.now(); let out = false;
   const exit = () => {
     if (out) return; out = true;
@@ -153,7 +153,7 @@ const introDone = new Promise(done => {
     if (out) return;
     const p = Math.min((now - t0) / D, 1), e = p < .5 ? 4 * p * p * p : 1 - Math.pow(-2 * p + 2, 3) / 2;
     txt.textContent = msg.slice(0, Math.round(msg.length * Math.min(p * 1.5, 1)));
-    fill.style.transform = `scaleX(${e})`; pct.textContent = Math.round(e * 100) + "%";
+    fill.style.transform = `scaleX(${e})`;
     if (p < 1) requestAnimationFrame(tick); else setTimeout(exit, 350);
   })(t0);
   loader.addEventListener("click", exit); addEventListener("keydown", exit, { once: true });

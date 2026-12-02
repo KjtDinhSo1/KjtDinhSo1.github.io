@@ -8,3 +8,4 @@ node_modules/
 test/
 server.js
 assets/du-an/goc/
+.unslop-anything/

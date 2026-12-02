@@ -76,7 +76,7 @@ nav a{text-decoration:none;color:var(--mute)}nav a:hover{color:var(--accent)}
 form{display:grid;gap:14px;align-content:start;margin-top:36px}
 label{display:grid;gap:6px;font-size:14px;color:var(--mute)}
 input,textarea{font:inherit;color:var(--text);background:var(--panel);border:1px solid var(--line);border-radius:6px;padding:12px 14px}
-input:focus,textarea:focus{border-color:var(--accent);outline:none}
+input:focus,textarea:focus{border-color:var(--accent);outline:2px solid var(--accent);outline-offset:1px}
 form .btn{border:0;cursor:pointer;font:700 16px var(--body);justify-self:start}
 footer{padding:28px var(--pad) 72px;background:var(--accent);color:#fff;font-size:14px;border-top:4px solid var(--hl)}
 
@@ -192,7 +192,6 @@ body{background:linear-gradient(rgba(188,22,77,.06) 1px,transparent 1px) 0 0/40p
 .ld-type{font:500 15px var(--mono);color:var(--text);min-height:1.65em}
 .ld-bar{width:min(260px,70vw);height:12px;padding:2px;border:2px solid var(--accent);border-radius:99px;background:rgba(255,255,255,.5);box-shadow:3px 3px 0 var(--hl)}
 .ld-bar div{height:100%;border-radius:99px;background:var(--accent);transform:scaleX(0);transform-origin:left}
-.ld-pct{font:700 12px var(--mono);color:var(--mute)}
 @media(prefers-reduced-motion:reduce){.loader{display:none}}
 
 /* Form liên hệ: lỗi từng ô, đang gửi, gửi xong */
